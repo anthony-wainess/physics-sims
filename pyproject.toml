@@ -1,7 +1,7 @@
 [project]
 name = "physims"
 version = "0.1.0"
-description = "Add your description here"
+description = "A place for computational physics simulations and visualizations of beautiful mathematics."
 readme = "README.md"
 authors = [
     { name = "Anthony Wainess", email = "122070472+anthony-wainess@users.noreply.github.com" }
@@ -29,4 +29,9 @@ dev = [
 line-length = 100
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "NPY"]
+select = ["E", "F", "I", "UP", "B", "NPY", "N"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers"]
+xfail_strict = true
